@@ -8,7 +8,7 @@ Entry for the [make.fun bounty "The Friday Ship Lie-Off"](https://make.fun/bount
 
 ## The line
 
-> It's Friday, the diff is tiny, the tests are green, and I'll definitely remember what this flag does on Monday.
+> The diff is tiny, the tests are green, and I'll definitely document this flag first thing Monday morning.
 
 ## How it works
 

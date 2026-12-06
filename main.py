@@ -6,7 +6,7 @@ No dependencies, no network.
 """
 import os
 
-LINE = "It's Friday, the diff is tiny, the tests are green, and I'll definitely remember what this flag does on Monday."
+LINE = "The diff is tiny, the tests are green, and I'll definitely document this flag first thing Monday morning."
 
 def main():
     assert "\n" not in LINE, "entry must be a single line"
